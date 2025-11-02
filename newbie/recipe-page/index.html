@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<!-- displays site properly based on user's device -->
+
+		<link
+			rel="icon"
+			type="image/png"
+			sizes="32x32"
+			href="./assets/images/favicon-32x32.png"
+		/>
+
+		<link rel="stylesheet" href="./src/output.css" />
+
+		<!-- FONT - YOUNG SERIF -->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Young+Serif:wght@100..900&display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+			rel="stylesheet"
+		/>
+		<script src="main.js" defer></script>
+		<title>Frontend Mentor | Recipe page</title>
+	</head>
+
+	<body
+		class="bg-bg-body font-outfit text-xs min-h-screen m-auto flex flex-col align-center justify-center text-[1rem] xs:max-w-[600px] xs:bg-bg-body xs:mt-[6vw] xs:mb-[6vw]"
+	>
+		<header
+			class="bg-bg-element xs:p-5 xs:pb-0 rounded-2xl rounded-bl-none rounded-br-none"
+		>
+			<img
+				class="rounded-lg"
+				src="/assets/images/image-omelette.jpeg"
+				alt="omeletto image"
+			/>
+		</header>
+
+		<main class="bg-bg-element p-5 text-text-content font-outfit w-full">
+			<section class="my-4">
+				<h1
+					class="font-young-serif font-bold text-2xl xs:text-4xl mb-2"
+				>
+					Simple Omelette Recipe
+				</h1>
+				<p>
+					An easy and quick dish, perfect for any meal. This classic
+					omelette combines beaten eggs cooked to perfection,
+					optionally filled with your choice of cheese, vegetables, or
+					meats.
+				</p>
+			</section>
+			<section class="bg-list-bg dark:bg-list-bg p-2 pt-1 rounded-lg my-6">
+				<h3 class="mt-4 my-2 text-lg text-list-header font-bold">
+					Preparation time Total
+				</h3>
+				<ul class="list-disc pl-6">
+					<li class="marker:text-cl-h2">
+						<span class="font-bold">Total: </span> Approximately 10
+						minutes
+					</li>
+					<li class="marker:text-cl-h2">
+						<span class="font-bold">Preparation: </span> 5 minutes
+					</li>
+					<li class="marker:text-cl-h2">
+						<span class="font-bold">Cooking: </span> 5 minutes
+					</li>
+				</ul>
+			</section>
+			<section class="my-6">
+				<h2 class="text-2xl font-young-serif font-bold text-cl-h2">
+					Ingredients
+				</h2>
+				<ul class="pl-6 list-disc">
+					<li class="marker:text-cl-h2">2-3 large eggs</li>
+					<li class="marker:text-cl-h2">Salt, to taste</li>
+					<li class="marker:text-cl-h2">Pepper, to taste</li>
+					<li class="marker:text-cl-h2">
+						1 tablespoon of butter or oil
+					</li>
+					<li class="marker:text-cl-h2">
+						<span class="font-bold">Optional fillings:</span>cheese,
+						diced vegetables, cooked meats, herbs
+					</li>
+				</ul>
+			</section>
+			<hr class="text-gray-300" />
+			<section class="my-6">
+				<h2 class="text-cl-h2 font-bold text-2xl font-young-serif">
+					Instructions
+				</h2>
+				<ul class="list-decimal pl-6 marker:font-bold">
+					<li class="marker:text-cl-h2">
+						<span class="font-bold">Beat the eggs: </span>I a bowl,
+						beat the eggs with a pinch of salt and pepper until they
+						are well mixed. You can add a tablespoon of water or
+						milk for a fluffier texture.
+					</li>
+					<li class="marker:text-cl-h2">
+						<span class="font-bold">Heat the pan: </span>Place a
+						non-stick frying pan over medium heat and add butter or
+						oil.
+					</li>
+					<li class="marker:text-cl-h2">
+						<span class="font-bold">Cook the omelette: </span>Once
+						the butter is melted and bubbling, pour in the eggs.
+						Tilt the pan to ensure the eggs evenly coat the surface.
+					</li>
+					<li class="marker:text-cl-h2">
+						<span class="font-bold">Add fillings (optional): </span
+						>When the eggs begin to set at the edges but are still
+						slightly runny in the middle, sprinkle your chosen
+						fillings over one half of the omelette.
+					</li>
+					<li class="marker:text-cl-h2">
+						<span class="font-bold">Fold and serve: </span>As the
+						omelette continues to cook, carefully lift one edge and
+						fold it over the fillings. Let it cook for another
+						minute, then slide it onto a plate.
+					</li>
+					<li class="marker:text-cl-h2">
+						<span class="font-bold">Enjoy: </span>Serve hot, with
+						additional salt and pepper if needed.
+					</li>
+				</ul>
+			</section>
+			<hr class="text-gray-300" />
+			<section class="my-6">
+				<h2 class="font-young-serif font-bold text-2xl text-cl-h2">
+					Nutrition
+				</h2>
+				<p>
+					The table below shows nutritional values per serving without
+					the additional fillings.
+				</p>
+				<table class="w-full">
+					<tr class="border-b border-t-none border-b-gray-500">
+						<td>Calories</td>
+						<td class="text-cl-h2 p-2 font-bold">277kcal</td>
+					</tr>
+					<tr class="border-b border-t-none border-b-gray-500">
+						<td>Carbs</td>
+						<td class="text-cl-h2 p-2 font-bold">0g</td>
+					</tr>
+					<tr class="border-b border-t-none border-b-gray-500">
+						<td>Protein</td>
+						<td class="text-cl-h2 p-2 font-bold">20g</td>
+					</tr>
+					<tr class="border-b border-t-none border-b-gray-500">
+						<td>Fat</td>
+						<td class="text-cl-h2 p-2 font-bold">22g</td>
+					</tr>
+				</table>
+			</section>
+		</main>
+		<footer class="bg-bg-element p-4 rounded-bl-2xl rounded-br-2xl">
+			<div class="attribution">
+				Challenge by
+				<a
+					href="https://www.frontendmentor.io?ref=challenge"
+					target="_blank"
+					>Frontend Mentor</a
+				>. Coded by
+				<a class="text-blue-500 dark:text-green-700" href="#"
+					>Savvycode</a
+				>.
+			</div>
+		</footer>
+		<aside
+			class="sticky left-full mr-1 bottom-5 fix bg-gray-800 hover:bg-gray-600 max-w-fit text-white p-2 rounded-2xl"
+		>
+		<button id="theme-toggle">dark</button>
+		</aside>
+	</body>
+</html>
